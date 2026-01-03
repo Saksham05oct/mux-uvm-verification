@@ -1,0 +1,10 @@
+# Simulator output
+work/
+qrun.out/
+*.log
+*.vcd
+*.wlf
+*.ucdb
+
+# Editor
+.vscode/
